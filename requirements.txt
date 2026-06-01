@@ -144,7 +144,7 @@ python-dotenv==1.2.2
     # via
     #   mlflow-skinny
     #   pydantic-settings
-python-engineio==4.13.1
+python-engineio==4.13.2
     # via python-socketio
 python-multipart==0.0.26
     # via mcp
